@@ -20,7 +20,7 @@ defusedxml==0.7.1
 emoji==2.16.0
 executing==2.3.0
 fastjsonschema==2.22.2
-filelock==4.2.4
+filelock==4.3.0
 fqdn==1.6.0
 fsspec==2026.9.0
 h11==0.16.0
